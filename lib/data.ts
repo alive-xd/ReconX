@@ -80,6 +80,7 @@ export const osintTools: Tool[] = [
   { id: "sherlock", name: "Sherlock", url: "https://github.com/sherlock-project/sherlock", categories: ["Username Intelligence"] },
   { id: "maigret", name: "Maigret", url: "https://github.com/soxoj/maigret", categories: ["Username Intelligence"] },
   { id: "whatsmyname", name: "WhatsMyName", url: "https://whatsmyname.app", categories: ["Username Intelligence"] },
+  { id: "usersearch", name: "UserSearch", url: "https://usersearch.com/", categories: ["Username Intelligence", "Email Intelligence"] },
   
   // Company, Source, Packages
   { id: "opencorporates", name: "OpenCorporates", url: "https://opencorporates.com", categories: ["Company Intelligence"] },
